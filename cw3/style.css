@@ -1,0 +1,42 @@
+#t1 {
+    color: rgba(0,0,0,0.1);
+}
+#t2 {
+    color: rgba(0, 0, 0, 0.5)
+
+}
+
+#t3 {
+    color: rgba(0, 0, 0, 1);
+}
+
+#wyroznij{
+    color: blue;
+    background-color: yellow;
+    text-decoration: underline;
+    opacity 0.5;
+}
+
+#wyroznij {
+    background-color: lightblue;
+    padding: 10px;
+    border-radius: 6px;
+}
+
+a:link{
+    color:maroon;
+
+}
+
+a:visited{
+    color:gray;
+}
+
+article:hover{
+    background-color: yellow;
+    text-decoration: 20px;
+}
+
+input:focus{
+    background-color: yellowgreen;
+}

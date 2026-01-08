@@ -1,0 +1,42 @@
+body {
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    padding: 40px;
+    background: #f2f2f2;
+}
+
+
+.box {
+    border: 3px solid purple;
+    padding: 15px;
+    width: 400px;
+    background: white;
+}
+
+
+h2 {
+    text-align: center;
+    text-transform: uppercase;
+    letter-spacing: 6px;
+    margin-top: 0;
+}
+
+
+img {
+    width: 100%;
+    border: 3px dotted green;
+    margin: 10px 0;
+}
+
+
+ul {
+    color: blue;
+}
+
+
+.czerwone {
+    color: red;
+    font-weight: bold;
+    text-transform: uppercase;
+}

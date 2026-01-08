@@ -1,0 +1,29 @@
+body{
+    font-family: Arial, sans-serif;
+}
+h1{
+    text-align: center;
+    text-shadow: 2px 2px 2px gray;
+}
+form{
+    width: 300px;
+    margin: 0 auto;
+}
+label{
+    display: block;
+    margin-top: 15px;
+}
+select{
+    border: 2px dashed red;
+}
+input{
+    border: 2px solid blue;
+    padding: 5px;
+}
+button{
+    margin-top: 15px;
+    padding: 8px 12px;
+    color: red;
+    text-transform: uppercase;
+    font-weight: bold;
+}
